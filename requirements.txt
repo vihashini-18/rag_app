@@ -1,0 +1,8 @@
+streamlit
+langchain
+pinecone-client
+google-genai
+sentence-transformers
+tiktoken
+joblib
+python-dotenv
